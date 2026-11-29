@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/07ck-b_lcyng8.css","style"]
+:HL["/_next/static/chunks/0x5cpintl.jdp.css","style"]
+:HL["/_next/static/media/52acd2ded95ac6cd-s.p.0m8zba_.74ap~.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/57696fb0c8dcfe1f-s.p.0q8ap6lvl~lms.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/890431f0a0104557-s.p.12wwj~hk_82v7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8f2ca9bed5019488-s.p.0k6rmjnr3ru99.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"portfolio","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"news-app","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"WdN_jD42wpoR9U05b-oWb"}

@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/07dvwg~gso1-w.js","/_next/static/chunks/0dop.kxny70.1.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0foxse.pb9zyo.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/adaa_help"}],["$","div",null,{"className":"studio-container status-page","children":[["$","p",null,{"className":"status-code","aria-hidden":"true","children":"↗"}],["$","h1",null,{"children":"تم نقل هذه الصفحة"}],["$","p",null,{"children":"أصبحت هذه الصفحة متاحة على عنوان جديد، ونقلك إليها تلقائيًا خلال لحظات."}],["$","div",null,{"className":"status-actions","children":["$","a",null,{"className":"button button-primary","href":"/adaa_help","children":"الانتقال إلى الصفحة الجديدة"}]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/095dczw2eu0bi.js","async":true}]],["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WdN_jD42wpoR9U05b-oWb"}
+4:null
